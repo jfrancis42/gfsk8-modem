@@ -1,0 +1,42 @@
+# Build directories and output
+build/
+build-rpi/
+build-windows/
+/js8rx/
+/js8tx/
+
+# Compiled artifacts
+*.a
+*.so
+*.so.*
+*.dll
+*.exe
+*.o
+libgfsk8modem.a
+
+# Autotools generated files
+Makefile
+Makefile.in
+Makefile.am
+aclocal.m4
+autom4te.cache/
+build-aux/
+config.log
+config.status
+configure
+m4/
+
+# Reference source tree (large git clone — not part of the library)
+source/
+samples/
+
+# Claude-generated docs
+embedded.md
+
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
