@@ -30,7 +30,7 @@ m4/
 source/
 samples/
 
-# Claude-generated docs
+# Working notes, not part of the library
 embedded.md
 
 # Editor / OS
